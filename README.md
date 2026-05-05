@@ -1,4 +1,6 @@
-# edge-after-costs
+# execution-aware-backtester
+
+[![ci](https://github.com/Takshil-Kunadia/execution-aware-backtester/actions/workflows/ci.yml/badge.svg)](https://github.com/Takshil-Kunadia/execution-aware-backtester/actions/workflows/ci.yml)
 
 **An execution-aware research platform for intraday futures.** It generates a realistic
 synthetic market, runs strategies through pluggable fill models (naive, taker, queue-aware
@@ -169,7 +171,7 @@ Thin notebooks that call the package; committed without outputs and executed by
   stripped-notebook check.
 
 ```text
-edge-after-costs/
+execution-aware-backtester/
 ├── configs/            default.yaml (registered run), small.yaml (fast)
 ├── docs/               decision-rule.md, report.md, data.md, adr/, figures/
 ├── notebooks/          01-05, stripped
@@ -207,7 +209,7 @@ costs; the pooled-trial DSR is deliberately conservative. Details are in
 
 ## About the author
 
-_Placeholder for the owner to fill in._
+Built by [Takshil](https://github.com/Takshil-Kunadia).
 
 ## License
 

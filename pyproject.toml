@@ -5,6 +5,7 @@ description = "Execution-aware research platform for intraday futures: does the 
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 license = { text = "MIT" }
+authors = [{ name = "Takshil" }]
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
@@ -16,6 +17,9 @@ dependencies = [
     "typer>=0.29.3",
     "vectorbt>=1.2.2",
 ]
+
+[project.urls]
+Repository = "https://github.com/Takshil-Kunadia/execution-aware-backtester"
 
 [project.scripts]
 edgecosts = "edgecosts.cli:app"
